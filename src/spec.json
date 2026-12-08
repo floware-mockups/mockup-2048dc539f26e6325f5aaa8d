@@ -1,0 +1,175 @@
+{
+  "title": "Presenze del laboratorio didattico",
+  "description": "Gestione delle entrate, delle uscite e delle attività svolte in un laboratorio didattico.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Presenze",
+      "description": "Registro giornaliero delle presenze e delle attività del laboratorio.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "18"
+        },
+        {
+          "label": "Uscite registrate",
+          "value": "14"
+        },
+        {
+          "label": "Attività svolte",
+          "value": "9"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "Lumo",
+          "09:00",
+          "12:00",
+          "Esperimenti con carta"
+        ],
+        [
+          "12/05/2025",
+          "Vela",
+          "09:05",
+          "12:00",
+          "Esperimenti con carta"
+        ],
+        [
+          "12/05/2025",
+          "Nubi",
+          "09:10",
+          "12:05",
+          "Modellini a incastro"
+        ],
+        [
+          "12/05/2025",
+          "Timo",
+          "09:00",
+          "12:10",
+          "Modellini a incastro"
+        ],
+        [
+          "13/05/2025",
+          "Lumo",
+          "14:00",
+          "17:00",
+          "Colori naturali"
+        ],
+        [
+          "13/05/2025",
+          "Vela",
+          "14:05",
+          "17:00",
+          "Colori naturali"
+        ],
+        [
+          "13/05/2025",
+          "Nubi",
+          "14:00",
+          "16:55",
+          "Piccoli circuiti"
+        ],
+        [
+          "13/05/2025",
+          "Timo",
+          "14:10",
+          "17:00",
+          "Piccoli circuiti"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ]
+    },
+    {
+      "id": "riepilogo-attivita",
+      "title": "Riepilogo attività",
+      "description": "Elenco delle attività svolte, con data e partecipanti presenti.",
+      "metrics": [
+        {
+          "label": "Attività diverse",
+          "value": "4"
+        },
+        {
+          "label": "Sessioni",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Partecipanti",
+        "Durata"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "Esperimenti con carta",
+          "Lumo, Vela",
+          "3 ore"
+        ],
+        [
+          "12/05/2025",
+          "Modellini a incastro",
+          "Nubi, Timo",
+          "3 ore"
+        ],
+        [
+          "13/05/2025",
+          "Colori naturali",
+          "Lumo, Vela",
+          "3 ore"
+        ],
+        [
+          "13/05/2025",
+          "Piccoli circuiti",
+          "Nubi, Timo",
+          "3 ore"
+        ],
+        [
+          "14/05/2025",
+          "Esperimenti con carta",
+          "Lumo, Nubi",
+          "2 ore"
+        ],
+        [
+          "14/05/2025",
+          "Modellini a incastro",
+          "Vela, Timo",
+          "2 ore"
+        ],
+        [
+          "15/05/2025",
+          "Colori naturali",
+          "Nubi, Timo",
+          "2 ore"
+        ],
+        [
+          "15/05/2025",
+          "Piccoli circuiti",
+          "Lumo, Vela",
+          "2 ore"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Partecipanti",
+        "Durata"
+      ]
+    }
+  ]
+}
